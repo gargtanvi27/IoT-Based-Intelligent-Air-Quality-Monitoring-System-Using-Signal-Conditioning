@@ -1,0 +1,11 @@
+{
+    "pm25": 33,
+    "pm10": 81,
+    "co2": 637,
+    "temperature": 25,
+    "humidity": 50,
+    "voc": 251,
+    "quality": "MODERATE",
+    "date": "03-07-2026",
+    "time": "12:07:33"
+}
