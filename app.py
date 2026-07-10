@@ -16,7 +16,7 @@ st.set_page_config(
 # -----------------------------
 # AUTO REFRESH EVERY 2 SECONDS
 # -----------------------------
-st_autorefresh(interval=2000, key="refresh")
+st_autorefresh(interval=10000, key="refresh")
 
 # -----------------------------
 # LOAD LATEST DATA

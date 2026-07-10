@@ -7,7 +7,7 @@ from datetime import datetime
 
 try:
     from streamlit_autorefresh import st_autorefresh
-    st_autorefresh(interval=2000, key="device_health_refresh")
+    st_autorefresh(interval=10000, key="device_health_refresh")
 except:
     pass
 
